@@ -1,4 +1,4 @@
-# Rakit Digital Studio
+# PijarWeb Studio
 
 Website portofolio jasa pembuatan website, dikelola oleh Andry.
 
